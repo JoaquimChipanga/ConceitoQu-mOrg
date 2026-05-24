@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Compostos Inorgânicos</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f8ff;
+      margin: 20px;
+      padding: 20px;
+    }
+
+    h1, h2, h3 {
+      color: #003366;
+    }
+
+    .secao {
+      background: #ffffff;
+      border: 2px solid #cce7ff;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 2px 2px 6px #aaccee;
+    }
+
+    .botao {
+      background-color: #007acc;
+      color: white;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+
+    .botao:hover {
+      background-color: #005c99;
+    }
+
+    .conteudo {
+      display: none;
+      padding: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #aaa;
+      padding: 8px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #ddeeff;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #666;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Trabalho de Química: Compostos Inorgânicos</h1>
+
+  <div class="secao">
+    <button class="botao" onclick="toggle('introducao')">Mostrar/Ocultar Introdução</button>
+    <div id="introducao" class="conteudo">
+      <p>A Química Inorgânica estuda compostos que não têm o carbono como base. As quatro principais classes são: ácidos, bases, sais e óxidos.</p>
+    </div>
+  </div>
+
+  <div class="secao">
+    <button class="botao" onclick="toggle('acidos')">Ácidos</button>
+    <div id="acidos" class="conteudo">
+      <p><strong>Definição:</strong> liberam H⁺ em solução aquosa.</p>
+      <p><strong>Exemplos:</strong> HCl, H₂SO₄</p>
+      <p><strong>Usos:</strong> baterias, limpeza, fertilizantes.</p>
+    </div>
+  </div>
+
+  <div class="secao">
+    <button class="botao" onclick="toggle('bases')">Bases</button>
+    <div id="bases" class="conteudo">
+      <p><strong>Definição:</strong> liberam OH⁻ em solução.</p>
+      <p><strong>Exemplos:</strong> NaOH, Ca(OH)₂</p>
+      <p><strong>Usos:</strong> sabões, antiácidos.</p>
+    </div>
+  </div>
+
+  <div class="secao">
+    <button class="botao" onclick="toggle('sais')">Sais</button>
+    <div id="sais" class="conteudo">
+      <p><strong>Definição:</strong> formados pela neutralização entre ácidos e bases.</p>
+      <p><strong>Exemplos:</strong> NaCl, CaSO₄</p>
+      <p><strong>Usos:</strong> alimentação, fertilizantes.</p>
+    </div>
+  </div>
+
+  <div class="secao">
+    <button class="botao" onclick="toggle('oxidos')">Óxidos</button>
+    <div id="oxidos" class="conteudo">
+      <p><strong>Definição:</strong> compostos binários com oxigênio.</p>
+      <p><strong>Tipos:</strong> ácidos, básicos, anfóteros, neutros.</p>
+      <p><strong>Exemplos:</strong> CO₂, Na₂O, Al₂O₃</p>
+      <p><strong>Usos:</strong> cimento, poluentes, síntese química.</p>
+    </div>
+  </div>
+
+  <div class="secao">
+    <button class="botao" onclick="toggle('comparacao')">Tabela Comparativa</button>
+    <div id="comparacao" class="conteudo">
+      <table>
+        <tr>
+          <th>Propriedade</th>
+          <th>Ácidos</th>
+          <th>Bases</th>
+          <th>Sais</th>
+          <th>Óxidos</th>
+        </tr>
+        <tr>
+          <td>Íon liberado</td>
+          <td>H⁺</td>
+          <td>OH⁻</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>pH</td>
+          <td>&lt; 7</td>
+          <td>&gt; 7</td>
+          <td>≈ 7</td>
+          <td>Variável</td>
+        </tr>
+        <tr>
+          <td>Exemplo</td>
+          <td>HCl</td>
+          <td>NaOH</td>
+          <td>NaCl</td>
+          <td>CO₂</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="secao">
+    <button class="botao" onclick="toggle('conclusao')">Conclusão</button>
+    <div id="conclusao" class="conteudo">
+      <p>Compreender as classes de compostos inorgânicos permite aplicar o conhecimento químico de forma consciente e sustentável no nosso cotidiano.</p>
+    </div>
+  </div>
+
+  <footer>
+    Trabalho desenvolvido por Joaquim Chipanga &copy; 2026
+  </footer>
+
+  <script>
+    function toggle(id) {
+      var elem = document.getElementById(id);
+      if (elem.style.display === "block") {
+        elem.style.display = "none";
+      } else {
+        elem.style.display = "block";
+      }
+    }
+  </script>
+
+</body>
+</html>
